@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gaims"
+description = "Game-based AI Measurement System"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "SimLeek", email = "simulator.leek@gmail.com"}
+]
+keywords = ["reinforcement-learning", "curiosity", "intrinsic-motivation", "compression"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = "test_*.py"
+addopts = "-v -s --tb=short"
